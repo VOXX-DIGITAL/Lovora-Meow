@@ -1,24 +1,24 @@
 <div align="center">
-
-# LOVORA MEOW
-
-### Interactive Surprise Studio
-
-**Designed & Developed by VOXX DIGITAL**
-
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" /> <img src="https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase" alt="Supabase" />
-
-<a href="https://lovorameowbysisirey.vercel.app"><img src="https://img.shields.io/badge/EXPLORE-LIVE_DEMO-EC4899?style=for-the-badge&logo=vercel" alt="Live demo" /></a>
-
+  <h1>LOVORA MEOW</h1>
+  <h3>Interactive Surprise &amp; Digital Experience Studio</h3>
+  <p>Designed &amp; Developed by <a href="https://github.com/VOXX-DIGITAL"><strong>VOXX DIGITAL</strong></a></p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&amp;logo=vite&amp;logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0891B2?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Supabase-181818?style=for-the-badge&amp;logo=supabase&amp;logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
+  <p><a href="https://lovorameowbysisirey.vercel.app"><img src="https://img.shields.io/badge/EXPLORE-LIVE_WEBSITE-EC4899?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Live website" /></a></p>
+  <p><em>Turning personalized stories into memorable digital experiences.</em></p>
 </div>
 
 ---
 
-## Overview
+## Project Overview
 
 Lovora Meow is a mobile-first digital experience builder for personalized celebrations, interactive greetings and shareable surprises. It combines animated storytelling with a visual editor and configurable cloud services.
 
-## Features
+## Key Features
 
 - Multi-step experience editor with customizable themes and scene ordering.
 - Animated cakes, balloons, wishes, envelopes, galleries and confetti.
@@ -29,7 +29,9 @@ Lovora Meow is a mobile-first digital experience builder for personalized celebr
 - Seasonal templates, creator dashboard and owner scene settings.
 - Touch-friendly controls and reduced-motion support.
 
-## Technology stack
+## Technology Stack
+
+<p align="center"><img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,supabase,vercel&amp;theme=dark" alt="Technology stack" /></p>
 
 | Layer | Technology |
 | --- | --- |
@@ -39,7 +41,7 @@ Lovora Meow is a mobile-first digital experience builder for personalized celebr
 | Backend and authentication | Supabase, server API handlers |
 | Deployment | Vercel |
 
-## Getting started
+## Getting Started
 
 Node.js 20+ and npm are recommended.
 
@@ -55,6 +57,10 @@ npm run typecheck
 npm run build
 npm run preview
 ```
+
+## Live Deployment
+
+[Visit Lovora Meow](https://lovorameowbysisirey.vercel.app)
 
 ## Configuration
 
@@ -78,15 +84,14 @@ Local drafts are device-specific and subject to browser storage limits. Publishe
 ---
 
 <div align="center">
-
-<img src="https://github.com/VOXX-DIGITAL.png" width="90" alt="VOXX DIGITAL" />
-
-### VOXX DIGITAL
-
-**BUILD · AUTOMATE · SCALE**
-
-[GitHub](https://github.com/VOXX-DIGITAL) · [Website](https://voxx.site)
-
-**Beyond Code. Beyond Ordinary.**
-
+  <img src="https://github.com/VOXX-DIGITAL.png" width="100" alt="VOXX DIGITAL logo" />
+  <h2>VOXX DIGITAL</h2>
+  <h3>BUILD · AUTOMATE · SCALE</h3>
+  <p>Web Development · AI Integration · Automation · Digital Innovation</p>
+  <a href="https://github.com/VOXX-DIGITAL"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+  <a href="https://voxx.site"><img src="https://img.shields.io/badge/Website-7C3AED?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Website" /></a>
+  <a href="https://www.instagram.com/voxx_site/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
+  <a href="https://t.me/voxxsite"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram" /></a>
+  <p><strong>Beyond Code. Beyond Ordinary.</strong></p>
+  <p>© 2026 VOXX DIGITAL</p>
 </div>
